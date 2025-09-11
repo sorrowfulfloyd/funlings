@@ -31,8 +31,8 @@ if [ ! -f "$src" ]; then
   exit 1
 fi
 
-echo "Compiling $src -> $out ..."
+echo "Compiling $src -> $out..."
 gcc -Wall -Wextra -O2 -std=c11 "$src" -o "$out"
 
-echo "Running $project ..."
+echo "Running $project..."
 ./"$out"

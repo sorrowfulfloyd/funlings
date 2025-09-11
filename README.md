@@ -13,3 +13,4 @@
 - [Project Based Learning](https://github.com/practical-tutorials/project-based-learning)
 - [Writing a sqlite clone from scratch in C](https://cstack.github.io/db_tutorial/)
 - [A TUTORIAL ON POINTERS AND ARRAYS IN C](https://github.com/jflaherty/ptrtut13) 
+- [Project Ideas for Experienced Programmers](https://www.reddit.com/r/C_Programming/wiki/index/project-ideas/)
